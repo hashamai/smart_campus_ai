@@ -1,0 +1,10 @@
+attendees,crowd_level,destination,distance,enrolled_in_ai,has_permission,name,request_type,role,route_mode,service,severity,start,time_sensitivity,time_slot,urgency,use_heuristic
+10,3,AI Lab,500,True,True,Demo Student,Navigation_Only,Student,Weighted,AI Lab,9,Main Gate,10,09:00-10:00,9,True
+10,3,AI Lab,500,True,True,Demo Student,Eligibility_Check,Student,Weighted,AI Lab,9,Main Gate,10,09:00-10:00,9,True
+10,3,AI Lab,500,True,True,Demo Student,Booking_or_Scheduling,Student,Weighted,AI Lab,9,Main Gate,10,09:00-10:00,9,True
+10,3,AI Lab,500,True,True,Demo Student,Urgent_Service_Request,Student,Weighted,AI Lab,9,Main Gate,10,09:00-10:00,9,True
+10,3,AI Lab,500,True,True,Demo Student,Full_Service_Request,Student,Weighted,AI Lab,9,Main Gate,10,10:00-11:00,9,True
+10,3,AI Lab,500,True,False,Demo Student,Full_Service_Request,Student,Weighted,AI Lab,9,Main Gate,10,09:00-10:00,9,True
+10,3,AI Lab,500,True,True,Demo Student,Navigation_Only,Student,Unweighted,AI Lab,9,Main Gate,10,09:00-10:00,9,True
+10,3,AI Lab,500,True,True,Demo Student,Navigation_Only,Student,Weighted,AI Lab,9,Main Gate,10,09:00-10:00,9,False
+10,3,AI Lab,500,True,True,Demo Student,Booking_or_Scheduling,Student,Weighted,AI Lab,9,Main Gate,10,09:00-10:00,9,True
